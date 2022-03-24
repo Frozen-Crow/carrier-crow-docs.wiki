@@ -138,7 +138,7 @@ Besides, you can adjust the padding for any block/container/structure for mobile
 
 Please be advised, the default values ​​for the desktop version of emails/templates are used for mobile view. So if you are not going to use the same padding or text/image/button alignment, click on the "Mobile" icon and set padding/alignment which you like.
 
-## Content Menu
+# Content Menu
 
 <br/>
 <p align="center">
